@@ -1,0 +1,26 @@
+.intl-tel-input {
+    width: 100%;
+}
+.intl-tel-input .country-list {
+    border-radius: 8px;
+    background-color: #131313;
+    color: "#fff";
+    height: 800px;
+}
+
+.intl-tel-input .country-list {
+    background: white;
+    right: 0;
+}
+
+
+.iti-mobile .intl-tel-input .country-list {
+    bottom: 1.25rem;
+    top: unset;
+    left: .5125rem;
+    right: .5125rem;
+    max-width: calc(100% - 2 * .5125rem);
+    height: 400px;
+    position: fixed;
+    z-index: 10;
+}

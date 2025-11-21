@@ -1,0 +1,58 @@
+
+.label-1 {
+    left: 3.6rem;
+    top: .1rem;
+}
+.label-2 {
+    top: 1.5rem;
+    left: -.7rem;
+}
+.label-3 {
+    top: .4rem;
+    left: 3.9rem;
+}
+.label-4 {
+    top: 2rem;
+    left: 10rem;
+}
+.label-5 {
+    top: 2.1rem;
+    left: 1rem;
+}
+.label-6 {
+    top: 2.3rem;
+    left: 14.5rem;
+}
+
+@media screen and (max-width: 479px) {
+    .diagram_lines_wrapper {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    }
+    .diagram_lines_wrapper svg {
+    width: 100%;
+    height: auto; /* will be set dynamically by JS */
+    display: block;
+    }
+}
+
+.diagram_label {
+    opacity: 0;
+}
+
+.diagram_lines_wrapper path {
+    stroke-dasharray: 400;
+    stroke-dashoffset: 400;
+    transition: stroke-dashoffset 0.8s ease;
+}
+
+
+
+/* 
+items_center gap_11 mobile_col m_gap_5
+justify_center 
+*/

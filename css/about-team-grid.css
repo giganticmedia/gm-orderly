@@ -1,0 +1,57 @@
+@media screen and (max-width: 400px) and (min-width: 376px) {
+    .team_cell_hex {
+        width: 11rem;
+    }
+
+    .team_cell_profile_position {
+        max-width: 8.45rem;
+        font-size: .65rem;
+    }
+
+    .team_cell_text_container {
+        padding-top: 1px;
+        gap: 0;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    /* .team_rows_col {
+        margin: 0;
+    }
+
+    .team_cell_hex {
+        position: static;
+        margin: 0;
+    }
+
+    .team_rows_col .team_grid_2 {
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+        gap: 1rem;
+    } */
+    /*----------*/
+
+
+    /* .team_cell_hex {
+        width: 11rem;
+        height: 12.5rem;
+    }
+    
+    .team_cell_text_container {
+        padding-top: 1px;
+    }
+
+    .team_cell_profile_position {
+        max-width: 8rem;
+        font-size: .7rem;
+    }
+
+    .el_7 .team_cell_text_container {
+        max-width: 8rem;
+    } */
+
+    .team_cell_hex {
+        margin-left: -.5rem;
+    }
+}

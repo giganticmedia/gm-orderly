@@ -1,0 +1,43 @@
+.error {
+    color: var(--base-color-system--error-red-dark) !important;
+    border-color: var(--base-color-system--error-red-dark) !important;
+    font-size: inherit !important;
+    display: inherit !important;
+}
+
+label.error {
+    position: absolute;
+    bottom: 1.2rem;
+    height: 1.25rem;
+    opacity: 0;
+    margin: 0;
+    transition: opacity 250ms ease;
+}
+
+label.error.show {
+    opacity: 1;
+}
+
+.hubspot-input.error {
+    margin-bottom: 3rem !important;
+}
+
+@media screen and (max-width: 767px) {
+    .hubspot-input.error {
+        margin-bottom: 2.5rem !important;
+    }
+
+    .form_input_col.form_message_input_container.extra-margin {
+        margin-top: 2.25rem;
+    }
+
+    label.error {
+        bottom: 1rem;
+        height: auto;
+        font-size: .875rem !important;
+    }
+}
+
+#Phone-number-error {
+    bottom: -1.7rem;
+}

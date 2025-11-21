@@ -1,0 +1,154 @@
+.swiper-button-next:after,
+.swiper-button-prev:after {
+    display: none !important;
+}
+
+/*
+*   HOME HERO Swiper
+*/
+.video-swiper .swiper-button-prev::after,
+.video-swiper .swiper-button-next::after {
+    display: none !important;
+}
+
+.swiper-button-next.hero_swiper_nav,
+.swiper-button-prev.hero_swiper_nav {
+    left: unset; 
+    right: unset;
+    position: relative;
+}
+
+/*
+*   Industry Swiper
+*/
+.industry_swiper .swiper-button-prev,
+.industry_swiper .swiper-button-next {
+    right: unset !important;
+    left: unset !important;
+    position: relative !important;
+}
+
+.industry_swiper .swiper-button-prev::after,
+.industry_swiper .swiper-button-next::after {
+    display: none !important;
+}
+
+.swiper-slide.industry-slide {
+    opacity: 0 !important;
+    transition: opacity 0.25s ease;
+}
+
+.swiper-slide.industry-slide.swiper-slide-active {
+    opacity: 1 !important;
+}
+
+
+/*
+*   Testimonials Swiper
+*/
+.testimonials_swiper {
+    overflow: visible;
+}
+
+.testimonial_slide,
+.testimonial_slide_inner {
+    transition: all 0.5s ease !important;
+}
+
+.testimonial_slide_inner_bg_line svg {
+    width: 100%;
+    height: 100%;
+}
+
+.testimonial_slide.swiper-slide-active .testimonial_slide_inner_bg {
+    opacity: 1;
+}
+
+.testimonial_slide.swiper-slide-active {
+    bottom: 1.5rem;
+}
+
+@media screen and (max-width: 767px) {
+    .testimonial_slide.swiper-slide-active {
+        bottom: .75rem;
+    }
+}   
+
+.testimonials_swiper .swiper-button-prev,
+.testimonials_swiper .swiper-button-next {
+    right: unset !important;
+    left: unset !important;
+    position: relative !important;
+}
+
+.testimonials_swiper .swiper-button-prev::after,
+.testimonials_swiper .swiper-button-next::after {
+    display: none !important;
+}
+
+.swiper-pagination-bullet {
+    margin: 0 .5rem !important;
+    background-color: #D9D9D9 !important;
+    opacity: 1 !important;
+}
+
+.swiper-pagination-bullet.swiper-pagination-bullet-active {
+    background: var(--purple-gradient-2) !important;
+}
+
+
+@media screen and (max-width: 767px) {
+    .swiper-slide.testimonial_slide {
+        transition: height 1s ease;
+    }
+
+    .swiper-slide.swiper-slide-active.testimonial_slide {
+        height: 100% !important;
+    }
+}
+
+
+/*
+*   INDUSTRY - Ordering Swiper
+*/
+.swiper_overline_nav_tab.active .swiper_overline_nav_tab_line_inner {
+    width: 100%;
+}
+
+.swiper-slide.ordering_slide {
+    opacity: 0 !important;
+    transition: opacity 0.25s ease;
+}
+
+.swiper-slide.ordering_slide.swiper-slide-active {
+    opacity: 1 !important;
+}
+
+
+/* Repairers */
+.swiper_overline_nav_container.text-color-repairers .swiper_overline_nav_tab_line_inner {
+    background-color: var(--repairers);
+}
+
+/* Suppliers */
+.swiper_overline_nav_container.text-color-suppliers .swiper_overline_nav_tab_line_inner {
+    background-color: var(--suppliers);
+}
+
+/* Insurance */
+.swiper_overline_nav_container.text-color-insurance-carriers .swiper_overline_nav_tab_line_inner {
+    background-color: var(--insurers);
+}
+
+
+/*
+*   PLATFORM - 'What's under the hood'
+*/
+.ordering_swiper.fade .swiper-slide {
+    opacity: 0 !important;
+    transition: opacity 0.25s ease;
+}
+
+.ordering_swiper.fade .swiper-slide.swiper-slide-active {
+    opacity: 1 !important;
+}
